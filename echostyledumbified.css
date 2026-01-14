@@ -1,0 +1,101 @@
+h1{
+    text-align: center;
+}
+body{
+    text-align: center;
+    border: darkcyan solid 10px;
+    border-radius: 20px;
+    color: white;
+    background-color: darkslategray;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+.para1{
+    font-weight: bolder;
+    padding-left: 50px;
+    font-size: 35px;
+}
+p{
+    padding-left: 25px;
+    font-size: 20px;
+}
+.para3{
+    color: red;
+}
+h2{
+    padding-left: 25px;
+}
+a.link{
+    color: cyan;
+    background-color: transparent;
+    text-decoration: none;
+}
+.link{
+    color: cyan;
+    background-color: transparent;
+    text-decoration: underline;
+}
+.infoA{
+    font-weight: bolder;
+    font-size: 30px;
+}
+.header3{
+    font-size: 20px;
+}
+.underline{
+    text-decoration: underline;
+}
+.italic{
+    font-style: italic;
+}
+.divA{
+    background-color: rgb(40, 61, 61);
+    border: darkcyan solid 10px;
+    border-radius: 20px;
+    border-spacing: 50px;
+    margin: auto;
+    display: inline-block;
+    vertical-align: top;
+    padding: 10px;
+    padding-right: 30px;
+}
+.DivB{
+    background-color: rgb(40, 61, 61);
+    border: darkcyan solid 10px;
+    border-radius: 20px;
+    border-spacing: 50px;
+    margin: auto;
+    display: inline-block;
+    vertical-align: top;
+    padding: 10px;
+    padding-right: 30px;
+}
+.DivC{
+    background-color: rgb(40, 61, 61);
+    border: darkcyan solid 10px;
+    border-radius: 20px;
+    border-spacing: 50px;
+    margin: auto;
+    display: inline-block;
+    vertical-align: top;
+    padding: 10px;
+    padding-right: 30px;
+}
+.header4{
+font-size: 20px;
+    text-decoration: underline;
+
+}
+.troubleshootingheader{
+    font-size: 40px;
+}    
+.EchoImage{
+    
+    position: absolute;
+    left: 50px;
+    top: 50px;
+}
+.EchoDisc{
+    position: absolute;
+    right: 50px;
+    top: 50px;
+}
